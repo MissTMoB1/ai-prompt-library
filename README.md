@@ -26,16 +26,16 @@ Each entry includes a weak prompt, a strong prompt, and a **"Why It Works"** not
 
 | # | Entry | Skill Demonstrated |
 |---|---|---|
-| 1 | Searching for cybersecurity jobs | Using AI for what it does well (titles and keywords, not live listings) |
-| 2 | Writing a federal resume | Having the AI interview me first; preventing invented details |
-| 3 | Weekly study schedule | Carrying progress forward with a check-in form |
-| 4 | Training new grant monitors | Asking the AI to flag uncertainty instead of guessing |
-| 5 | Personnel and credential tracker | Building a tool instead of asking AI to track people; protecting PII |
-| 6 | Reviewing and improving my own prompt | Scoring with the 5 R's while keeping my original goal |
-| 7 | Explaining AI agents | Two-level explanation: simple, then professional |
-| 8 | Weak vs. strong prompts | Teaching from my own examples |
-| 9 | Comparing AI tools for reporting | Federal tool approval (FedRAMP) and flagging outdated information |
-| 10 | Certificate practice quiz | Review, test and retest cycle, one question at a time |
+| 1 | [Searching for cybersecurity jobs](entries/01-cybersecurity-job-search.md) | Using AI for what it does well (titles and keywords, not live listings) |
+| 2 | [Writing a federal resume](entries/02-federal-cybersecurity-resume.md) | Having the AI interview me first; preventing invented details |
+| 3 | [Weekly study schedule](entries/03-weekly-study-schedule.md) | Carrying progress forward with a check-in form |
+| 4 | [Training new grant monitors](entries/04-grant-monitor-training.md) | Asking the AI to flag uncertainty instead of guessing |
+| 5 | [Personnel and credential tracker](entries/05-personnel-credential-tracker.md) | Building a tool instead of asking AI to track people; protecting PII |
+| 6 | [Reviewing and improving my own prompt](entries/06-review-my-prompt.md) | Scoring with the 5 R's while keeping my original goal |
+| 7 | [Explaining AI agents](entries/07-explain-ai-agents.md) | Two-level explanation: simple, then professional |
+| 8 | [Weak vs. strong prompts](entries/08-weak-vs-strong-prompts.md) | Teaching from my own examples |
+| 9 | [Comparing AI tools for reporting](entries/09-compare-ai-reporting-tools.md) | Federal tool approval (FedRAMP) and flagging outdated information |
+| 10 | [Certificate practice quiz](entries/10-certificate-practice-quiz.md) | Review, test and retest cycle, one question at a time |
 
 ## Responsible AI Practices
 
